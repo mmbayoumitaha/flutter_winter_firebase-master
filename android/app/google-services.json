@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "128827635241",
+    "project_id": "winter-app-a9b32",
+    "storage_bucket": "winter-app-a9b32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128827635241:android:c0a772870a0fe9374a4e38",
+        "android_client_info": {
+          "package_name": "com.example.flutter_winter_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdrzXuDojjm9xXFBJTrP7W5xmM3L_3mqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
